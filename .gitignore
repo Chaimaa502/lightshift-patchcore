@@ -1,0 +1,23 @@
+# Environnements
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Donnees (licence MVTec : ne jamais committer)
+data/*
+!data/README.md
+
+# Resultats et modeles
+results/*
+!results/.gitkeep
+mlruns/
+*.pt
+*.pth
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

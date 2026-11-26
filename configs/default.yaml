@@ -1,0 +1,36 @@
+# Tous les parametres du projet. Ne jamais modifier une valeur en cachette dans le code.
+seed: 0
+
+data:
+  # Lien (junction) vers MVTec AD : lightshift-patchcore/data/mvtec_ad
+  root: data/mvtec_ad
+  categories: [bottle, carpet, hazelnut]
+  image_size: 224
+  resize: 256
+  # Images normales d'entrainement mises de cote = "normales cibles" pour B2/B3.
+  # Elles ne sont JAMAIS dans la banque memoire ni dans le test.
+  holdout_frac: 0.25
+  holdout_max: 80
+  max_test: null
+
+model:
+  backbone: wide_resnet50_2
+  pretrained: true
+  layers: [layer2, layer3]      # ablation : [layer2] ou [layer3]
+  coreset_ratio: 0.10           # 0.01 sur CPU pour les tests rapides
+  device: auto                  # auto | cpu | cuda
+  batch_size: 16
+  # B1 : augmentations photometriques pour la banque invariante
+  b1_copies: 1
+  b1_levels: [1, 2]             # volontairement plus faible que les niveaux de test
+
+shifts:
+  names: [gamma, brightness, contrast, color_temp, shading]
+  levels: [1, 2, 3, 4]
+
+conformal:
+  alpha: 0.05                   # FPR vise
+  n_cal: 50                     # images normales cibles pour B3
+  n_align: 20                   # images normales cibles pour B2 (adabn / coral)
+
+results_dir: results
