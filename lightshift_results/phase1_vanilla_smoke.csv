@@ -1,0 +1,2 @@
+category,image_auroc,image_ap,n_train,n_test,n_normal,n_defect,bank_size,fit_seconds,score_seconds,coreset,pixel_auroc,pixel_auroc_per_image,au_pro,ref_auroc,delta,GO
+bottle,1.0,0.9999999999999999,209,40,10,30,1638,8.940322575000039,0.38674921300003007,0.01,0.9854701754714763,0.9888669042034255,0.9441601797070698,1.0,0.0,True

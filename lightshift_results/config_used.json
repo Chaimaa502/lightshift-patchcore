@@ -1,0 +1,90 @@
+{
+  "categories": [
+    "bottle",
+    "capsule"
+  ],
+  "coreset": 0.1,
+  "max_test": 100,
+  "shifts": [
+    "gamma",
+    "brightness",
+    "contrast",
+    "color_temp",
+    "shading"
+  ],
+  "levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n_cal": 50,
+  "n_align": 20,
+  "holdout_frac": 0.35,
+  "holdout_max": 100,
+  "boot": 1000,
+  "b4_steps": 300,
+  "corruptions": [
+    "gaussian_blur",
+    "motion_blur",
+    "gaussian_noise",
+    "jpeg",
+    "perspective",
+    "occlusion",
+    "low_res"
+  ],
+  "corr_levels": [
+    1,
+    2,
+    3
+  ],
+  "n_values": [
+    0,
+    1,
+    5,
+    20,
+    50
+  ],
+  "ab_shifts": [
+    "gamma",
+    "brightness",
+    "contrast",
+    "color_temp",
+    "shading"
+  ],
+  "ab_levels": [
+    2,
+    4
+  ],
+  "ab_seeds": [
+    0
+  ],
+  "coreset_grid": [
+    0.01,
+    0.1,
+    0.25
+  ],
+  "seed": 0,
+  "image_size": 224,
+  "resize": 256,
+  "layers": [
+    "layer2",
+    "layer3"
+  ],
+  "batch_size": 16,
+  "alpha": 0.05,
+  "b1_copies": 1,
+  "b1_levels": [
+    1,
+    2
+  ],
+  "fpr_limit": 0.3,
+  "score_mode": "max",
+  "allow_overlap": false,
+  "device": "cuda"
+}

@@ -1,0 +1,16 @@
+categorie,train_normales,test_normales,test_defauts,types_defauts,masques,total_test
+bottle,209,20,63,3,3,83
+cable,223,0,0,8,8,0
+capsule,219,23,109,5,5,132
+carpet,0,28,69,5,5,97
+grid,264,21,57,5,5,78
+hazelnut,0,0,0,4,4,0
+leather,245,32,92,5,5,124
+metal_nut,220,22,93,4,4,115
+pill,267,26,141,7,7,167
+screw,320,41,119,5,5,160
+tile,230,33,84,5,5,117
+toothbrush,60,12,30,1,1,42
+transistor,0,0,0,4,4,0
+wood,247,19,60,5,5,79
+zipper,240,32,119,7,7,151
